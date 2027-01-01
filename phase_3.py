@@ -14,8 +14,15 @@ sales_data = np.array([
 
 
 cropped = sales_data[0:3]
+#  - axis=0 → Works vertically (column-wise).
+# - axis=1 → Works horizontally (row-wise).
+# print the sumof the values columnwise 
+# print(np.sum(sales_data, axis = 0))
 
-print(cropped)
+# print the sumof the values rowwise 
+print(np.sum(sales_data[:, 1:], axis = 0))
+
+# Note sales_data[rowstarting : End, Columnstarting : End]
 
 # total sales per year
 
